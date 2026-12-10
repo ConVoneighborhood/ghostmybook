@@ -6,6 +6,7 @@
     ["index.html", "Home", "home"],
     ["write.html", "Write With Us", "write"],
     ["bookstore.html", "Bookstore", "store"],
+    ["reading-room.html", "Reading Room", "read"],
     ["publish.html", "Publish", "publish"],
     ["about.html", "About", "about"]
   ];
@@ -68,6 +69,7 @@
           "</ul></div>" +
           "<div><h4>Books</h4><ul>" +
             '<li><a href="bookstore.html">Bookstore</a></li>' +
+            '<li><a href="reading-room.html">Reading Room</a></li>' +
             '<li><a href="publish.html">Publish your book</a></li>' +
             '<li><a href="publish.html#authors">For authors</a></li>' +
           "</ul></div>" +

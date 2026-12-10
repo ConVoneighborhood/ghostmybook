@@ -29,6 +29,7 @@
       blurb: "The smallest lighthouse on the coast learns that a small light can still guide a ship home." }
   ];
 
+  window.GMB_BOOKS = BOOKS;
   var shelf = document.getElementById("shelf");
   if (!shelf) return;
   var q = document.getElementById("f-search");
@@ -67,7 +68,7 @@
       return '<article class="book">' + cover(b, "button") +
         '<div class="book-info"><div class="t">' + esc(b.title) + '</div><div class="a">by ' + esc(b.author) + '</div>' +
         '<div class="stars" aria-label="' + b.rating + ' of 5 stars">' + stars(b.rating) + '</div>' +
-        '<div class="p">' + esc(b.genre) + "</div></div></article>";
+        '<div class="p">' + esc(b.genre) + ' · <a href="reading-room.html?book=' + b.id + '#reader">Read online</a></div></div></article>';
     }).join("") : '<p class="muted center" style="grid-column:1/-1">No volumes match your search. Try another title or genre.</p>';
   }
 
@@ -84,9 +85,10 @@
         '<p class="lede" style="font-size:19px;margin:0 0 8px">by ' + esc(b.author) + "</p>" +
         '<div class="stars">' + stars(b.rating) + "</div>" +
         "<p>" + esc(b.blurb) + "</p>" +
-        '<table class="ledger" style="font-size:15px;margin:14px 0 20px"><tr><td>Pages</td><td>' + b.pages + "</td></tr><tr><td>Published</td><td>" + b.year + " · GhostMyBook</td></tr><tr><td>Formats</td><td>Paperback, E-book</td></tr></table>" +
+        '<table class="ledger" style="font-size:15px;margin:14px 0 20px"><tr><td>Pages</td><td>' + b.pages + "</td></tr><tr><td>Published</td><td>" + b.year + " · GhostMyBook</td></tr><tr><td>Formats</td><td>Read online, Paperback, E-book</td></tr></table>" +
         '<div style="display:flex;gap:12px;flex-wrap:wrap">' +
-          '<button class="btn red sm" data-add="' + b.id + '" data-format="Paperback">Add Paperback' + "</button>" +
+          '<a class="btn red sm" href="reading-room.html?book=' + b.id + '#reader">Read Online</a>' +
+          '<button class="btn outline sm" data-add="' + b.id + '" data-format="Paperback">Add Paperback' + "</button>" +
           '<button class="btn outline sm" data-add="' + b.id + '" data-format="E-book">Add E-book' + "</button>" +
         "</div>" +
         '<p class="small muted added-note" style="display:none;margin-top:12px">✓ Placed in your satchel.</p>' +

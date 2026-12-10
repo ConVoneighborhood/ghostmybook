@@ -2,20 +2,18 @@
 
 Frontend website for **GhostMyBook**, a department of ConVo Neighborhood: ghostwriting and creative document services, plus a bookstore and publishing platform where authors sell their books.
 
-Old-world (1700s–1900s) design: parchment, letterpress type, ornaments and wax seals.
+Old-world look with a modern layout: vintage photographs (`images/`), serif display type and ornaments.
 
 ## Pages
 
 | File | Page |
 | --- | --- |
 | `index.html` | Home |
-| `services.html` | Services |
-| `packages.html` | Packages and prices |
-| `how-it-works.html` | Process |
+| `write.html` | Write With Us: services, packages, process, production, terms |
 | `bookstore.html` | Bookstore (sample listings) |
-| `publish.html` | Publish with us (author register) |
-| `rights.html` | Confidentiality and rights |
-| `faq.html` | FAQ |
+| `reading-room.html` | Reading Room: pay to read online, free samples |
+| `publish.html` | Publish: for authors, author register |
+| `about.html` | About, confidentiality and rights, FAQ |
 | `consultation.html` | Book a 55-minute consultation |
 
 ## Structure
@@ -41,3 +39,4 @@ Forms, the satchel and checkout are front-end previews. These come with the back
 - Consultation booking delivery and scheduling
 - Author accounts, uploads and royalties
 - Real book catalogue, checkout and payments
+- Pay-to-read unlocking and reader accounts

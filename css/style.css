@@ -313,3 +313,26 @@ footer li { margin-bottom: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 .kicker { display: block; font-family: var(--fell-sc); font-size: 16px; letter-spacing: .08em; color: var(--oxblood); margin-bottom: 6px; }
+
+/* ---------- Reading Room ---------- */
+.reader { display: grid; grid-template-columns: 220px minmax(0,1fr); gap: 40px; align-items: start; }
+.reader-side .book-cover { max-width: 220px; cursor: default; }
+.reader-side .book-cover:hover { transform: none; }
+.reader-side dl { font-size: 14px; color: var(--ink-soft); margin: 18px 0 0; }
+.reader-side dt { font-weight: 600; color: var(--ink); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.reader-side dd { margin: 0 0 10px; }
+.page { position: relative; background: #fffbf1; border: 1px solid var(--line); box-shadow: 0 1px 0 var(--line), 8px 8px 0 -1px var(--paper-2), 8px 8px 0 0 var(--line), 0 24px 40px -28px rgba(40,25,10,.55); padding: clamp(28px, 5vw, 60px) clamp(22px, 6vw, 72px) 0; overflow: hidden; }
+.page .chapter { text-align: center; font-family: var(--fell-sc); color: var(--oxblood); letter-spacing: .12em; }
+.page h2 { text-align: center; margin-bottom: 26px; }
+.page .text { font-family: var(--fell); font-size: 20px; line-height: 1.75; max-width: 62ch; margin: 0 auto; }
+.page .text p { margin: 0 0 1em; text-indent: 1.6em; }
+.page .text p:first-child { text-indent: 0; }
+.page .text p:first-child::first-letter { float: left; font-family: var(--display); font-weight: 900; font-size: 4.2em; line-height: .82; padding: 6px 10px 0 0; color: var(--oxblood); }
+.page .fade { position: relative; height: 200px; margin-top: -200px; background: linear-gradient(to bottom, rgba(255,251,241,0), #fffbf1 75%); }
+.lock { position: relative; text-align: center; padding: 8px 0 44px; }
+.lock .seal { width: 64px; height: 64px; border-radius: 50%; margin: 0 auto 14px; display: grid; place-items: center; background: radial-gradient(circle at 35% 30%, #a33a32, var(--oxblood) 55%, #4a0f0f); color: #f5d9c4; font-size: 24px; box-shadow: inset 0 0 0 4px rgba(0,0,0,.18), 0 8px 16px -6px rgba(60,10,10,.6); }
+.lock h3 { margin-bottom: 6px; }
+.lock p { color: var(--ink-soft); margin: 0 auto 18px; max-width: 46ch; }
+.access { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
+@media (max-width: 920px) { .reader { grid-template-columns: minmax(0,1fr); } .reader-side { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 18px; align-items: start; } .reader-side dl { margin: 0; } .access { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 600px) { .page .text { font-size: 18px; } }

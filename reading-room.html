@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Room · GhostMyBook</title>
+<meta name="description" content="Pay to read books online in the GhostMyBook Reading Room. Start with a free sample, unlock the full book and read on any device.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body data-page="read">
+<div id="site-header"></div>
+
+<main>
+  <header class="page-head">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">The Reading Room</span>
+        <h1>Pull up a chair and read</h1>
+        <p class="lede">Read books by GhostMyBook authors right here, on any device. Start with a free sample, then pay to unlock the whole book. Every read supports the author.</p>
+        <div class="btn-row"><a class="btn red" href="#reader">Try a Free Sample</a><a class="btn outline" href="bookstore.html">Choose a Book</a></div>
+      </div>
+      <figure class="photo tilt-r">
+        <img src="images/classroom.jpg" alt="A teacher reads aloud from a book to three children in a mid-century classroom" width="972" height="1218" style="aspect-ratio:4/3">
+      </figure>
+    </div>
+  </header>
+
+  <!-- How it works -->
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Pay to Read</span>
+        <h2>How reading online works</h2>
+      </div>
+      <ol class="steps" style="padding:0;margin:0">
+        <li><h3>Find a book</h3><p>Browse the bookstore by genre, title or author.</p></li>
+        <li><h3>Read a free sample</h3><p>The opening pages of every book are free to read.</p></li>
+        <li><h3>Pay to unlock</h3><p>Unlock the full book to keep reading online.</p></li>
+        <li><h3>Read anywhere</h3><p>Pick up where you left off on your phone, tablet or computer.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Reader -->
+  <section id="reader" class="tint">
+    <div class="wrap reader">
+      <aside class="reader-side" id="reader-side"></aside>
+      <article class="page">
+        <div id="reader-text"></div>
+        <div class="fade"></div>
+        <div class="lock">
+          <div class="seal" aria-hidden="true">⚿</div>
+          <h3>The rest of this book is waiting</h3>
+          <p>Unlock the full book to keep reading in the Reading Room. Your place is saved, and the author earns from every read.</p>
+          <button class="btn red" id="unlock">Unlock &amp; Keep Reading</button>
+          <p class="small muted" id="unlock-note" style="display:none;margin-top:14px">Paid reading opens when reader accounts and payments are connected.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Access options -->
+  <section>
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Ways to Read</span>
+        <h2>Read online, or take it home</h2>
+      </div>
+      <div class="access">
+        <div class="card"><div class="icon">❦</div><h3>Read online</h3><p class="muted">Pay to unlock a book and read it in the Reading Room, with your place saved.</p></div>
+        <div class="card"><div class="icon">✉</div><h3>E-book</h3><p class="muted">Buy a digital copy to keep on your own reader.</p></div>
+        <div class="card"><div class="icon">✒</div><h3>Paperback</h3><p class="muted">Order a printed copy for the shelf, or as a gift.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">For Authors</span>
+        <h2>Get paid every time someone reads your book</h2>
+        <p class="lede">Publish on GhostMyBook and readers can pay to read your book online, as well as buy it in paperback and e-book.</p>
+        <div class="btn-row"><a class="btn light" href="publish.html">Publish Your Book</a></div>
+      </div>
+      <figure class="photo tilt-l" style="max-width:380px;justify-self:center">
+        <img src="images/literacy-stamp.jpg" alt="Vintage postage stamp of a teacher at a reading board with students" width="485" height="695" style="aspect-ratio:auto">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+<script src="js/bookstore.js"></script>
+<script>
+{
+  const SAMPLE = {
+    b01: { chapter: "Chapter One", title: "The Last Lamp on Wharf Street", paras: [
+      "Father had always said that a lamplighter must never hurry, for a flame lit in haste is a flame that gutters before midnight. So on the evening he did not come home, I took his pole from its hook by the door, wrapped his grey scarf twice about my throat, and walked the route slowly, exactly as he had taught me.",
+      "The harbour fog had come in early. It hung over the cobbles like wet wool, and the ships at anchor were nothing but the creak of rope and the low complaint of timber. I lit the first lamp at the corner of Chandler's Row, and the glass bloomed gold, and for a moment I felt him beside me, counting under his breath.",
+      "By the eleventh lamp I had noticed the windows. Each house I passed had a candle burning in an upper room, though it was not yet seven and no sensible family wasted wax before supper. By the twentieth I understood that the candles had been lit for him, and that every one of them was waiting.",
+      "Mrs. Abernathy at the bakery was the first to speak. She stepped out beneath her lamp, flour still on her sleeves, and pressed a small folded paper into my hand. “He said if ever you walked the route alone,” she whispered, “you were to have this.”"
+    ]}
+  };
+  const books = window.GMB_BOOKS || [];
+  const id = new URLSearchParams(location.search).get("book") || "b01";
+  const b = books.find(x => x.id === id) || books[0];
+  const esc = t => { const d = document.createElement("div"); d.textContent = t; return d.innerHTML; };
+  if (b) {
+    document.getElementById("reader-side").innerHTML =
+      '<div class="book-cover" style="--c:' + b.color + '"><span class="bc-orn">❧</span><span class="bc-title">' + esc(b.title) + '</span><span class="bc-author">' + esc(b.author) + '</span></div>' +
+      '<dl><dt>Now reading</dt><dd>' + esc(b.title) + '</dd><dt>Author</dt><dd>' + esc(b.author) + '</dd><dt>Genre</dt><dd>' + esc(b.genre) + '</dd><dt>Length</dt><dd>' + b.pages + ' pages</dd></dl>' +
+      '<a class="btn outline sm" href="bookstore.html" style="margin-top:6px">Choose Another Book</a>';
+    const s = SAMPLE[b.id];
+    document.getElementById("reader-text").innerHTML = s
+      ? '<p class="chapter">' + esc(s.chapter) + '</p><h2>' + esc(s.title) + '</h2><div class="text">' + s.paras.map(p => '<p>' + esc(p) + '</p>').join("") + '</div>'
+      : '<p class="chapter">Free Sample</p><h2>' + esc(b.title) + '</h2><div class="text"><p>' + esc(b.blurb) + '</p><p>The opening pages of this book will appear here once the author uploads the manuscript. Every book in the Reading Room begins with a free sample like this one.</p><p>For now, try the free sample of The Lamplighter’s Daughter to see how reading online will feel.</p></div>';
+  }
+  document.getElementById("unlock").addEventListener("click", () => {
+    document.getElementById("unlock-note").style.display = "block";
+  });
+}
+</script>
+</body>
+</html>

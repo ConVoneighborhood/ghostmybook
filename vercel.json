@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/services", "destination": "/write#services", "permanent": true },
+    { "source": "/packages", "destination": "/write#packages", "permanent": true },
+    { "source": "/how-it-works", "destination": "/write#process", "permanent": true },
+    { "source": "/rights", "destination": "/about#rights", "permanent": true },
+    { "source": "/faq", "destination": "/about#faq", "permanent": true }
+  ]
 }

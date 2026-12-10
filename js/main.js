@@ -4,13 +4,10 @@
 
   var NAV = [
     ["index.html", "Home", "home"],
-    ["services.html", "Services", "services"],
-    ["packages.html", "Packages", "packages"],
-    ["how-it-works.html", "How It Works", "how"],
-    ["bookstore.html", "The Bookstore", "store"],
-    ["publish.html", "Publish With Us", "publish"],
-    ["rights.html", "Rights & Privacy", "rights"],
-    ["faq.html", "FAQ", "faq"]
+    ["write.html", "Write With Us", "write"],
+    ["bookstore.html", "Bookstore", "store"],
+    ["publish.html", "Publish", "publish"],
+    ["about.html", "About", "about"]
   ];
 
   /* ---------- Storage (safe) ---------- */
@@ -26,38 +23,29 @@
     var el = document.getElementById("site-header");
     if (!el) return;
     var page = document.body.getAttribute("data-page");
-    var links = NAV.map(function (n, i) {
-      return (i ? '<span class="sep" aria-hidden="true">✦</span>' : "") +
-        '<a href="' + n[0] + '"' + (n[2] === page ? ' class="active" aria-current="page"' : "") + ">" + n[1] + "</a>";
+    var links = NAV.map(function (n) {
+      return '<a href="' + n[0] + '"' + (n[2] === page ? ' class="active" aria-current="page"' : "") + ">" + n[1] + "</a>";
     }).join("");
     el.innerHTML =
       '<div class="topbar"><div class="wrap">' +
-        "<span>A Department of ConVo Neighborhood</span>" +
-        '<span>Writing · Publishing · Bookselling</span>' +
-        '<a href="consultation.html">Book a 55-Minute Consultation →</a>' +
+        "<span>A department of ConVo Neighborhood</span>" +
+        '<a href="consultation.html">Book a 55-minute consultation →</a>' +
       "</div></div>" +
-      '<header class="masthead"><div class="wrap">' +
-        '<div class="est">— Established in the Year MMXXVI —</div>' +
-        '<a class="brand" href="index.html">Ghost<em>My</em>Book</a>' +
-        '<p class="motto">“You bring the story. We put it into words, and prepare it for the world.”</p>' +
-      "</div></header>" +
-      '<hr class="double-rule">' +
-      '<nav class="nav" aria-label="Main"><div class="wrap">' +
-        '<button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">☰ Contents</button>' +
-        '<div class="nav-links" id="nav-links" style="display:contents">' + links +
-          '<a href="#" class="cart-link" data-open-cart>Satchel<span class="cart-count">0</span></a>' +
+      '<header class="site-header"><div class="wrap header-row">' +
+        '<a class="logo" href="index.html">Ghost<em>My</em>Book<small>Writers · Publishers · Booksellers</small></a>' +
+        '<nav class="nav-links" id="nav-links" aria-label="Main">' + links + "</nav>" +
+        '<div class="header-actions">' +
+          '<button class="satchel" data-open-cart aria-label="Open satchel">Satchel <span class="cart-count">0</span></button>' +
+          '<a class="btn red sm" href="consultation.html">Book a Consultation</a>' +
+          '<button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>' +
         "</div>" +
-      "</div></nav>" +
-      '<hr class="single-rule">';
-
-    var toggle = el.querySelector(".nav-toggle");
+      "</div></header>";
+    var btn = el.querySelector(".menu-btn");
     var nl = el.querySelector(".nav-links");
-    function syncNav() { nl.style.display = window.innerWidth <= 860 ? "" : "contents"; }
-    syncNav();
-    window.addEventListener("resize", syncNav);
-    toggle.addEventListener("click", function () {
+    btn.addEventListener("click", function () {
       var open = nl.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "×" : "☰";
     });
   }
 
@@ -70,26 +58,26 @@
         '<div class="foot-grid">' +
           "<div>" +
             '<div class="foot-brand">Ghost<em>My</em>Book</div>' +
-            '<p class="small">A ghostwriting, publishing and bookselling house of ConVo Neighborhood. We write for those with a story to tell, and we publish and sell the works of authors from every walk of life.</p>' +
+            '<p class="small" style="max-width:36ch">We write for people with a story to tell, then publish and sell books from authors everywhere. A department of ConVo Neighborhood.</p>' +
           "</div>" +
+          "<div><h4>Write</h4><ul>" +
+            '<li><a href="write.html#services">Services</a></li>' +
+            '<li><a href="write.html#packages">Packages</a></li>' +
+            '<li><a href="write.html#process">How it works</a></li>' +
+            '<li><a href="consultation.html">Book a consultation</a></li>' +
+          "</ul></div>" +
+          "<div><h4>Books</h4><ul>" +
+            '<li><a href="bookstore.html">Bookstore</a></li>' +
+            '<li><a href="publish.html">Publish your book</a></li>' +
+            '<li><a href="publish.html#authors">For authors</a></li>' +
+          "</ul></div>" +
           "<div><h4>The House</h4><ul>" +
-            '<li><a href="services.html">Services</a></li>' +
-            '<li><a href="packages.html">Packages &amp; Prices</a></li>' +
-            '<li><a href="how-it-works.html">How It Works</a></li>' +
-            '<li><a href="consultation.html">Book a Consultation</a></li>' +
-          "</ul></div>" +
-          "<div><h4>The Bookstore</h4><ul>" +
-            '<li><a href="bookstore.html">Browse Books</a></li>' +
-            '<li><a href="publish.html">Publish Your Book</a></li>' +
-            '<li><a href="publish.html#royalties">Author Royalties</a></li>' +
-          "</ul></div>" +
-          "<div><h4>Fine Print</h4><ul>" +
-            '<li><a href="rights.html">Confidentiality &amp; Rights</a></li>' +
-            '<li><a href="faq.html">Questions Answered</a></li>' +
-            '<li><a href="faq.html#payments">Deposits &amp; Payments</a></li>' +
+            '<li><a href="about.html">About us</a></li>' +
+            '<li><a href="about.html#rights">Confidentiality &amp; rights</a></li>' +
+            '<li><a href="about.html#faq">Questions</a></li>' +
           "</ul></div>" +
         "</div>" +
-        '<div class="colophon">Set in Playfair, Old Standard &amp; Fell types · © ' + year + " GhostMyBook, a department of ConVo Neighborhood · All rights reserved</div>" +
+        '<div class="colophon"><span>© ' + year + " GhostMyBook · A department of ConVo Neighborhood</span><span>Old-world craft, made for the modern author</span></div>" +
       "</div></footer>";
   }
 
@@ -109,7 +97,7 @@
     d.setAttribute("aria-label", "Your satchel");
     d.innerHTML =
       '<button class="modal-close" data-close-cart aria-label="Close">×</button>' +
-      '<span class="kicker">Your Satchel</span><h2>Books Chosen</h2>' +
+      '<span class="eyebrow">Your Satchel</span><h2>Books chosen</h2>' +
       '<div class="drawer-lines"></div>' +
       '<p class="drawer-total" style="font-family:var(--display);font-size:24px;font-weight:700;margin:18px 0"></p>' +
       '<button class="btn red" style="width:100%" data-checkout>Proceed to Checkout</button>' +
@@ -126,10 +114,9 @@
       return;
     }
     lines.innerHTML = cart.map(function (i, idx) {
-      return '<div class="line"><div><strong>' + i.title + '</strong><br><span class="small muted">' + i.format + " × " + i.qty + '</span><br><button class="remove" data-remove="' + idx + '">Remove</button></div><div>' + money(i.price * i.qty) + "</div></div>";
+      return '<div class="line"><div><strong>' + i.title + '</strong><br><span class="small muted">' + i.format + " × " + i.qty + '</span><br><button class="remove" data-remove="' + idx + '">Remove</button></div></div>';
     }).join("");
-    var total = cart.reduce(function (s, i) { return s + i.price * i.qty; }, 0);
-    drawer.querySelector(".drawer-total").textContent = "Total: " + money(total);
+    drawer.querySelector(".drawer-total").textContent = "";
   }
 
   function addToCart(item) {

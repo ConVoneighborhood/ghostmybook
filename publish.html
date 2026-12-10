@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Publish With Us · GhostMyBook</title>
-<meta name="description" content="Self-publish your book on GhostMyBook. Upload your manuscript, set your price, and sell in paperback and e-book.">
+<title>Publish · GhostMyBook</title>
+<meta name="description" content="Publish your book on GhostMyBook. Upload your manuscript, set your price and sell in paperback and e-book.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -15,63 +15,81 @@
 <div id="site-header"></div>
 
 <main>
-  <header class="page-head wrap">
-    <span class="kicker">The Press is Open</span>
-    <h1>Publish With GhostMyBook</h1>
-    <p class="lede">Whether we wrote it together or you wrote it yourself, your book can be published and sold here, in paperback and e-book, to readers everywhere.</p>
+  <header class="page-head">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Publish With Us</span>
+        <h1>The press is open to every author</h1>
+        <p class="lede">Whether we wrote it together or you wrote it yourself, your book can be published and sold here, in paperback and e-book.</p>
+        <div class="btn-row"><a class="btn red" href="#register">Join the Author Register</a><a class="btn outline" href="bookstore.html">See the Bookstore</a></div>
+      </div>
+      <figure class="photo tilt-r">
+        <img src="images/old-anchor-inn.jpg" alt="An old English inn with a black timber porch and an anchor on its gable" width="998" height="1272">
+      </figure>
+    </div>
   </header>
 
-  <section style="padding-top:20px">
-    <div class="wrap">
-      <div class="grid g3">
-        <div class="card center"><div class="num">I.</div><h3>Open an author account</h3><p>Create your author page with your name, biography and portrait.</p></div>
-        <div class="card center"><div class="num">II.</div><h3>Upload your book</h3><p>Add your manuscript, cover, description, genre and keywords.</p></div>
-        <div class="card center"><div class="num">III.</div><h3>Set your price</h3><p>Choose your formats (paperback, e-book, or both) and set your own price.</p></div>
-        <div class="card center"><div class="num">IV.</div><h3>We review it</h3><p>Our team checks files and content so every book on our shelves meets the standard.</p></div>
-        <div class="card center"><div class="num">V.</div><h3>Go live</h3><p>Your book appears in the GhostMyBook Bookstore, ready for readers to buy.</p></div>
-        <div class="card center"><div class="num">VI.</div><h3>Earn royalties</h3><p>Follow your sales and collect your earnings from your author dashboard.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="royalties">
-    <div class="wrap grid g2" style="align-items:center">
-      <div>
-        <span class="kicker">For Authors</span>
-        <h2>Your book, your price, your rights</h2>
-        <p class="dropcap">Authors keep ownership of their work. You decide the price, the formats and the description, and you can update or withdraw your book at any time. Royalty rates, payout schedules and author terms will be published here when the bookstore opens.</p>
-        <p><a class="btn" href="bookstore.html">See the Bookstore</a></p>
-      </div>
-      <div class="plate">
-        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        <div class="plate-title">Need Help Before You Publish?</div>
-        <div class="ornament-rule"><span>✠</span></div>
-        <p style="text-align:left;margin:0 0 18px">✦ Editing &amp; proofreading<br>✦ Cover &amp; interior design<br>✦ Illustration &amp; images<br>✦ E-book formatting<br>✦ Print-ready files<br>✦ Book description &amp; metadata<br>✦ ISBN &amp; imprint guidance</p>
-        <a class="btn red small" href="consultation.html">Ask About Production</a>
-      </div>
-    </div>
-  </section>
-
   <section>
-    <div class="wrap" style="max-width:760px">
-      <div class="section-head">
-        <span class="kicker">The Author Register</span>
-        <h2>Be among the first authors</h2>
-        <p class="lede">Author accounts open soon. Leave your name and we'll write when the press is ready for your book.</p>
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Six Steps to the Shelf</span>
+        <h2>How publishing works</h2>
       </div>
-      <form data-soon class="stage">
-        <div class="form-row">
-          <div class="field"><label for="p-name">Your name</label><input id="p-name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="p-email">Email</label><input id="p-email" name="email" type="email" required autocomplete="email"></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label for="p-title">Working title</label><input id="p-title" name="title"></div>
-          <div class="field"><label for="p-stage">Your book is</label>
-            <select id="p-stage" name="stage"><option>Finished &amp; ready</option><option>Finished, needs editing</option><option>Still being written</option><option>Just an idea</option></select>
+      <div class="grid g3">
+        <div class="card"><span class="kicker">I.</span><h3>Open an author account</h3><p class="muted">Create your author page with your name, biography and portrait.</p></div>
+        <div class="card"><span class="kicker">II.</span><h3>Upload your book</h3><p class="muted">Add your manuscript, cover, description, genre and keywords.</p></div>
+        <div class="card"><span class="kicker">III.</span><h3>Set your price</h3><p class="muted">Choose paperback, e-book or both, and set your own price.</p></div>
+        <div class="card"><span class="kicker">IV.</span><h3>We review it</h3><p class="muted">Our team checks files and content so every book meets the standard.</p></div>
+        <div class="card"><span class="kicker">V.</span><h3>Go live</h3><p class="muted">Your book appears in the GhostMyBook Bookstore for readers to buy.</p></div>
+        <div class="card"><span class="kicker">VI.</span><h3>Earn royalties</h3><p class="muted">Follow your sales and collect your earnings from your author dashboard.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint" id="authors">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">For Authors</span>
+        <h2>Your book, your price, your rights</h2>
+        <p class="lede">Authors keep ownership of their work. You decide the price, the formats and the description, and you can update or withdraw your book at any time. Royalty rates and author terms will be published when author accounts open.</p>
+      </div>
+      <div class="card">
+        <h3>Need help before you publish?</h3>
+        <ul class="ticks">
+          <li>Editing and proofreading</li>
+          <li>Cover and interior design</li>
+          <li>Illustration and images</li>
+          <li>E-book formatting and print-ready files</li>
+          <li>Book description, ISBN and imprint guidance</li>
+        </ul>
+        <div class="btn-row" style="margin-top:20px"><a class="btn sm" href="consultation.html">Ask About Production</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="register">
+    <div class="wrap" style="max-width:780px">
+      <div class="head center">
+        <span class="eyebrow">The Author Register</span>
+        <h2>Be among the first authors</h2>
+        <p class="lede">Author accounts open soon. Leave your details and we'll write to you when the press is ready for your book.</p>
+      </div>
+      <form data-soon>
+        <fieldset class="stage">
+          <legend>Your details</legend>
+          <div class="form-row">
+            <div class="field"><label for="p-name">Your name</label><input id="p-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="p-email">Email</label><input id="p-email" name="email" type="email" required autocomplete="email"></div>
           </div>
-        </div>
-        <button class="btn red" type="submit">Join the Author Register</button>
-        <p class="soon-msg notice" style="display:none;margin-top:16px">Thank you. Your name is on the register. (Sign-ups will be saved once the author system is connected.)</p>
+          <div class="form-row">
+            <div class="field"><label for="p-title">Working title</label><input id="p-title" name="title"></div>
+            <div class="field"><label for="p-stage">Your book is</label>
+              <select id="p-stage" name="stage"><option>Finished and ready</option><option>Finished, needs editing</option><option>Still being written</option><option>Just an idea</option></select>
+            </div>
+          </div>
+          <button class="btn red" type="submit">Join the Author Register</button>
+          <p class="soon-msg notice" style="display:none;margin-top:16px">Thank you. Sign-ups will be saved once author accounts are connected.</p>
+        </fieldset>
       </form>
     </div>
   </section>

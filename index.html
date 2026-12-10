@@ -4,12 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GhostMyBook · Ghostwriting, Publishing &amp; Bookselling</title>
-<meta name="claude:search" content="Website preview for a ghostwriting, publishing and bookselling house. Visitors read about writing services and flat-price book packages, browse a bookstore of sample titles, and request a consultation. Styled like an old-world printed broadsheet with parchment, serif type, ornaments and wax seals.">
-
+<meta name="claude:search" content="Website for a ghostwriting, publishing and bookselling house. Visitors learn about writing services and book packages, browse a bookstore, find out how to publish, and request a consultation. It mixes vintage photographs, postage stamps and old newspaper advertising with a clean modern layout.">
 <meta name="description" content="GhostMyBook writes books and business documents for people with a story to tell, then publishes and sells books from authors everywhere. A department of ConVo Neighborhood.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -17,128 +16,155 @@
 <div id="site-header"></div>
 
 <main>
+  <!-- Hero -->
   <section class="hero">
-    <div class="wrap hero-grid">
+    <div class="wrap split">
       <div>
-        <span class="kicker">Ghostwriters · Publishers · Booksellers</span>
-        <h1>Your story deserves to be <em>finished</em>, bound &amp; sold.</h1>
-        <p class="lede">GhostMyBook turns ideas, memories and expertise into professionally written books and business materials, then publishes them and places them on our shelves for readers everywhere.</p>
-        <div class="hero-actions">
+        <span class="eyebrow">Writers · Publishers · Booksellers</span>
+        <h1>Every story deserves to be <em>written</em>, published &amp; read.</h1>
+        <p class="lede">GhostMyBook turns your ideas, memories and expertise into finished books and business documents. Then we publish them and sell them to readers everywhere.</p>
+        <div class="btn-row">
           <a class="btn red" href="consultation.html">Book a Consultation</a>
-          <a class="btn ghost" href="bookstore.html">Browse the Bookstore</a>
+          <a class="btn outline" href="bookstore.html">Visit the Bookstore</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>Your voice</strong>Every page sounds like you</div>
+          <div><strong>NDA included</strong>On every project</div>
+          <div><strong>100% yours</strong>Full rights to your manuscript</div>
         </div>
       </div>
-      <div class="plate">
-        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        <div class="plate-title">Our Promise to Every Author</div>
-        <div class="ornament-rule"><span>✠</span></div>
-        <blockquote>“You bring the story, knowledge, or idea. We help put it into words and prepare it for the world.”</blockquote>
-        <div class="sig">— The House of GhostMyBook</div>
-        <div class="seal">Confidential<br>✦<br>Client-Owned</div>
+      <div class="hero-collage">
+        <figure class="photo main tilt-r">
+          <img src="images/classroom.jpg" alt="A teacher reads from a book to three children in a mid-century classroom" width="972" height="1218">
+        </figure>
+        <figure class="photo stamp">
+          <img src="images/literacy-stamp.jpg" alt="Vintage postage stamp of a teacher at a reading board, titled 'La lutte contre l'analphabétisme'" width="485" height="695" loading="lazy">
+        </figure>
+        <div class="postmark">GhostMyBook<br>✦<br>Est. MMXXVI</div>
       </div>
     </div>
   </section>
 
-  <section class="band">
+  <!-- Three doors -->
+  <section class="tint">
     <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Two Doors, One House</span>
-        <h2>Write with us. Publish with us. Sell with us.</h2>
-        <div class="ornament-rule"><span>❦</span></div>
-      </div>
-      <div class="grid g2">
-        <div class="card">
-          <span class="kicker">The Writing Room</span>
-          <h3>We write it for you</h3>
-          <p>Memoirs, novels, cookbooks, children's books, business books, business plans, handbooks, brochures and more. Written in your voice, kept in confidence, and owned by you.</p>
-          <a class="btn small" href="services.html">See Our Services</a>
-        </div>
-        <div class="card">
-          <span class="kicker">The Bookstore &amp; Press</span>
-          <h3>We publish &amp; sell it</h3>
-          <p>Authors of every kind may publish on GhostMyBook, set their own prices and earn from each sale in paperback and e-book. Readers browse, buy and enjoy.</p>
-          <a class="btn small" href="publish.html">Publish Your Book</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">The Price List</span>
-        <h2>Flat prices, by the size of the book</h2>
-        <p class="lede">No charge by the word. Choose the size that fits your story.</p>
-      </div>
-      <div class="table-scroll">
-        <table class="ledger">
-          <thead><tr><th>Package</th><th>Price</th><th>Up to</th><th>Turnaround</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Short Story</strong></td><td>$1,500</td><td>≈ 7,500 words</td><td>1 week</td></tr>
-            <tr><td><strong>Medium Book</strong></td><td>$4,500</td><td>≈ 20,000 words</td><td>2 weeks</td></tr>
-            <tr><td><strong>Large Book</strong></td><td>$9,500</td><td>≈ 40,000 words</td><td>4 weeks</td></tr>
-            <tr><td><strong>Larger Book (Premium)</strong></td><td>$17,000</td><td>≈ 60,000 words</td><td>6–8 weeks</td></tr>
-            <tr><td><strong>Extra-Large / Series</strong></td><td>$30,000</td><td>≈ 75,000–100,000+ words</td><td>10–12 weeks</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="center" style="margin-top:26px"><a class="btn" href="packages.html">Compare Every Package</a></p>
-    </div>
-  </section>
-
-  <section class="band-dark">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">The Way of It</span>
-        <h2>From first conversation to finished book</h2>
-      </div>
-      <div class="grid g4">
-        <div><div class="num" style="font-family:var(--display);font-size:44px;color:var(--gold-light)">I.</div><h3>Choose a size</h3><p class="small">Pick the book size that matches your story.</p></div>
-        <div><div class="num" style="font-family:var(--display);font-size:44px;color:var(--gold-light)">II.</div><h3>Pick a category</h3><p class="small">Memoir, fiction, business, children's and more.</p></div>
-        <div><div class="num" style="font-family:var(--display);font-size:44px;color:var(--gold-light)">III.</div><h3>Book 55 minutes</h3><p class="small">A consultation to learn your voice and your goals.</p></div>
-        <div><div class="num" style="font-family:var(--display);font-size:44px;color:var(--gold-light)">IV.</div><h3>We write &amp; publish</h3><p class="small">Drafts, revisions, then onto our shelves if you wish.</p></div>
-      </div>
-      <p class="center" style="margin-top:30px"><a class="btn red" href="how-it-works.html">Read the Full Process</a></p>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">New Upon the Shelves</span>
-        <h2>From the GhostMyBook Bookstore</h2>
-      </div>
-      <div class="shelf">
-        <article class="book"><a class="book-cover" style="--c:#5a1414;text-decoration:none" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">The Lamplighter's Daughter</span><span class="bc-author">Eleanor Whitcombe</span></a></article>
-        <article class="book"><a class="book-cover" style="--c:#33432f;text-decoration:none" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">Letters From the Delta</span><span class="bc-author">Josiah Peterkin</span></a></article>
-        <article class="book"><a class="book-cover" style="--c:#6b3e17;text-decoration:none" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">Sunday Suppers at Grandmother's Table</span><span class="bc-author">Hattie Mae Collins</span></a></article>
-        <article class="book"><a class="book-cover" style="--c:#1f3346;text-decoration:none" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">The Merchant's Ledger</span><span class="bc-author">Adaeze Okonkwo</span></a></article>
-        <article class="book"><a class="book-cover" style="--c:#2c4a52;text-decoration:none" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">Pip and the Paper Moon</span><span class="bc-author">Clara Ashby</span></a></article>
-      </div>
-      <p class="center" style="margin-top:34px"><a class="btn" href="bookstore.html">Enter the Bookstore</a></p>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Our Solemn Pledges</span>
-        <h2>Written in confidence, owned by you</h2>
+      <div class="head center">
+        <span class="eyebrow">One House, Three Doors</span>
+        <h2>Write it. Publish it. Sell it.</h2>
+        <p class="lede">Come to us with an idea, a half-finished draft or a finished book. We'll take it the rest of the way.</p>
       </div>
       <div class="grid g3">
-        <div class="card center"><div class="num">✒</div><h3>Your Voice</h3><p>Structured interviews and your own materials guide every page, so the book sounds like you.</p></div>
-        <div class="card center"><div class="num">⚿</div><h3>Your Secrets</h3><p>Every project is confidential. A non-disclosure agreement is included with every package.</p></div>
-        <div class="card center"><div class="num">⚜</div><h3>Your Rights</h3><p>Upon full payment and completion, you receive 100% rights to your final manuscript.</p></div>
+        <article class="pillar">
+          <span class="no">The First Door</span>
+          <h3>We write it with you</h3>
+          <ul><li>Memoirs, novels and children's books</li><li>Cookbooks and business books</li><li>Business plans, handbooks and brochures</li></ul>
+          <a class="more" href="write.html">Write with us</a>
+        </article>
+        <article class="pillar">
+          <span class="no">The Second Door</span>
+          <h3>We publish it</h3>
+          <ul><li>Editing, cover and interior design</li><li>E-book and print-ready files</li><li>Your book listed in our bookstore</li></ul>
+          <a class="more" href="publish.html">Publish with us</a>
+        </article>
+        <article class="pillar">
+          <span class="no">The Third Door</span>
+          <h3>We sell it</h3>
+          <ul><li>Paperback and e-book sales</li><li>Your own author page</li><li>Earnings from every copy sold</li></ul>
+          <a class="more" href="bookstore.html">See the bookstore</a>
+        </article>
       </div>
     </div>
   </section>
 
+  <!-- Advert -->
   <section>
-    <div class="wrap center">
-      <div class="fleuron" aria-hidden="true"></div>
+    <div class="wrap split">
+      <div class="advert tilt-l">
+        <div class="advert-inner">
+          <div class="advert-title">GHOSTMYBOOK</div>
+          <p class="quote">“Written <em>for</em> You, <em>and</em> Owned by You”</p>
+          <hr>
+          <p class="fine">Bearing the highest regard for<br>Voice · Confidence · Craft</p>
+          <hr>
+          <p class="fine" style="font-size:14px">Consultations arranged upon application<br>Virtual first · Travel by arrangement</p>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">Our Promise</span>
+        <h2>The old-fashioned way of keeping your word</h2>
+        <p class="lede">We're built on things that never go out of style: listening carefully, writing well, keeping confidences and delivering what we promised.</p>
+        <ul class="ticks" style="margin-top:22px">
+          <li><strong>Your voice leads.</strong> Interviews and your own materials guide every chapter.</li>
+          <li><strong>Your secrets are kept.</strong> Every project comes with a non-disclosure agreement.</li>
+          <li><strong>Your book is yours.</strong> On full payment and completion, you own 100% of the manuscript.</li>
+          <li><strong>Nothing is hidden.</strong> Scope, timeline and any extras are agreed in writing first.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collage -->
+  <section class="tint">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Old-World Craft, Modern Service</span>
+        <h2>Handmade care, delivered from anywhere</h2>
+        <p class="lede">Your project is shaped by hand, page by page, the way books always were. We work with you online from consultation to final delivery, and we'll travel to you when a story is best told in person.</p>
+        <div class="btn-row"><a class="btn" href="write.html#process">See How It Works</a></div>
+      </div>
+      <div class="collage">
+        <figure class="photo"><img src="images/vintage-bicycle.jpg" alt="A vintage bicycle with wooden rims leaning against a white-painted window" width="1000" height="1388"></figure>
+        <figure class="photo"><img src="images/old-anchor-inn.jpg" alt="An old English inn with a black timber porch and an anchor on its gable" width="998" height="1272"></figure>
+        <figure class="photo"><img src="images/vintage-advert.jpg" alt="A newspaper advertisement from around 1900 with an engraved portrait of a woman in a hat" width="957" height="691"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="dark">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">How It Works</span>
+        <h2>From first conversation to finished book</h2>
+      </div>
+      <ol class="steps" style="padding:0;margin:0">
+        <li><h3>Choose your book size</h3><p>From a short story to a full series.</p></li>
+        <li><h3>Pick your category</h3><p>Memoir, fiction, business, children's and more.</p></li>
+        <li><h3>Book 55 minutes</h3><p>We learn your story, your voice and your goals.</p></li>
+        <li><h3>We write &amp; publish</h3><p>Drafts and revisions, then onto our shelves if you wish.</p></li>
+      </ol>
+      <div class="btn-row"><a class="btn light" href="consultation.html">Start With a Consultation</a></div>
+    </div>
+  </section>
+
+  <!-- Bookstore preview -->
+  <section>
+    <div class="wrap">
+      <div class="head" style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;max-width:none">
+        <div>
+          <span class="eyebrow">New on the Shelves</span>
+          <h2 style="margin:0">From the GhostMyBook Bookstore</h2>
+        </div>
+        <a class="btn outline sm" href="bookstore.html">Browse All Books</a>
+      </div>
+      <div class="shelf">
+        <a class="book-cover" style="--c:#5a1414" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">The Lamplighter's Daughter</span><span class="bc-author">Eleanor Whitcombe</span></a>
+        <a class="book-cover" style="--c:#33432f" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">Letters From the Delta</span><span class="bc-author">Josiah Peterkin</span></a>
+        <a class="book-cover" style="--c:#6b3e17" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">Sunday Suppers at Grandmother's Table</span><span class="bc-author">Hattie Mae Collins</span></a>
+        <a class="book-cover" style="--c:#1f3346" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">The Merchant's Ledger</span><span class="bc-author">Adaeze Okonkwo</span></a>
+        <a class="book-cover" style="--c:#2c4a52" href="bookstore.html"><span class="bc-orn">❧</span><span class="bc-title">Pip and the Paper Moon</span><span class="bc-author">Clara Ashby</span></a>
+      </div>
+      <p class="small muted" style="margin-top:18px">Sample titles shown while the bookstore is being built.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="tint center">
+    <div class="wrap">
+      <div class="ornament">❦</div>
       <h2>Every great book began as a conversation.</h2>
-      <p class="lede" style="max-width:680px;margin:0 auto 26px">Tell us about yours. A GhostMyBook writer will listen, ask the right questions, and show you the way forward.</p>
-      <a class="btn red" href="consultation.html">Book Your 55-Minute Consultation</a>
+      <p class="lede">Tell us about yours. A GhostMyBook writer will listen, ask the right questions and show you the way forward.</p>
+      <div class="btn-row" style="justify-content:center"><a class="btn red" href="consultation.html">Book Your 55-Minute Consultation</a></div>
     </div>
   </section>
 </main>

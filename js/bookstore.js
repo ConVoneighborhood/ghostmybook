@@ -59,8 +59,6 @@
     });
     var sort = s.value;
     list.sort(function (a, b) {
-      if (sort === "price-asc") return a.price - b.price;
-      if (sort === "price-desc") return b.price - a.price;
       if (sort === "title") return a.title.localeCompare(b.title);
       return b.rating - a.rating;
     });
@@ -69,7 +67,7 @@
       return '<article class="book">' + cover(b, "button") +
         '<div class="book-info"><div class="t">' + esc(b.title) + '</div><div class="a">by ' + esc(b.author) + '</div>' +
         '<div class="stars" aria-label="' + b.rating + ' of 5 stars">' + stars(b.rating) + '</div>' +
-        '<div class="p">' + GMB.money(b.price) + " · " + esc(b.genre) + "</div></div></article>";
+        '<div class="p">' + esc(b.genre) + "</div></div></article>";
     }).join("") : '<p class="muted center" style="grid-column:1/-1">No volumes match your search. Try another title or genre.</p>';
   }
 
@@ -88,8 +86,8 @@
         "<p>" + esc(b.blurb) + "</p>" +
         '<table class="ledger" style="font-size:15px;margin:14px 0 20px"><tr><td>Pages</td><td>' + b.pages + "</td></tr><tr><td>Published</td><td>" + b.year + " · GhostMyBook</td></tr><tr><td>Formats</td><td>Paperback, E-book</td></tr></table>" +
         '<div style="display:flex;gap:12px;flex-wrap:wrap">' +
-          '<button class="btn red small" data-add="' + b.id + '" data-format="Paperback">Paperback · ' + GMB.money(b.price) + "</button>" +
-          '<button class="btn small" data-add="' + b.id + '" data-format="E-book">E-book · ' + GMB.money(b.ebook) + "</button>" +
+          '<button class="btn red sm" data-add="' + b.id + '" data-format="Paperback">Add Paperback' + "</button>" +
+          '<button class="btn outline sm" data-add="' + b.id + '" data-format="E-book">Add E-book' + "</button>" +
         "</div>" +
         '<p class="small muted added-note" style="display:none;margin-top:12px">✓ Placed in your satchel.</p>' +
       "</div>";

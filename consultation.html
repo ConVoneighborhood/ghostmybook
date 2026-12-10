@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Consultation · GhostMyBook</title>
+<meta name="description" content="Choose your book size, pick your category, and book a 55-minute consultation with a GhostMyBook writer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body data-page="consult">
+<div id="site-header"></div>
+
+<main>
+  <header class="page-head wrap">
+    <span class="kicker">Request an Audience</span>
+    <h1>Book a 55-Minute Consultation</h1>
+    <p class="lede">Choose your book size. Pick your category. Tell us a little about yourself. A GhostMyBook writer will follow up to confirm your time and explain the next steps.</p>
+  </header>
+
+  <section style="padding-top:10px">
+    <div class="wrap" style="max-width:900px">
+      <form id="consult-form" novalidate>
+        <fieldset class="stage" style="margin:0 0 26px">
+          <legend class="sr-only" style="position:absolute;left:-9999px">Book size</legend>
+          <h3><span class="roman">I.</span> Choose your book size</h3>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="size" value="short" required><span>Short Story<small>$1,500 · ≈ 7,500 words</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="medium"><span>Medium Book<small>$4,500 · ≈ 20,000 words</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="large"><span>Large Book<small>$9,500 · ≈ 40,000 words</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="larger"><span>Larger Book (Premium)<small>$17,000 · ≈ 60,000 words</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="series"><span>Extra-Large / Series<small>$30,000 · 75,000–100,000+ words</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="custom"><span>Not a book / Not sure<small>Business documents or custom quote</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="stage" style="margin:0 0 26px">
+          <legend style="position:absolute;left:-9999px">Category</legend>
+          <h3><span class="roman">II.</span> Pick your category</h3>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="category" value="Memoir / Biography" required><span>Memoir / Biography</span></label>
+            <label class="choice"><input type="radio" name="category" value="Fiction"><span>Fiction</span></label>
+            <label class="choice"><input type="radio" name="category" value="Nonfiction"><span>Nonfiction</span></label>
+            <label class="choice"><input type="radio" name="category" value="Children's"><span>Children's Book</span></label>
+            <label class="choice"><input type="radio" name="category" value="Cookbook"><span>Cookbook</span></label>
+            <label class="choice"><input type="radio" name="category" value="Business Book"><span>Business Book</span></label>
+            <label class="choice"><input type="radio" name="category" value="Business Plan"><span>Business Plan</span></label>
+            <label class="choice"><input type="radio" name="category" value="Handbook / Bylaws"><span>Handbook / Bylaws</span></label>
+            <label class="choice"><input type="radio" name="category" value="Brochure / Flyer / Banner"><span>Brochure / Flyer / Banner</span></label>
+            <label class="choice"><input type="radio" name="category" value="Other"><span>Something Else</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="stage" style="margin:0 0 26px">
+          <legend style="position:absolute;left:-9999px">Your details</legend>
+          <h3><span class="roman">III.</span> Tell us about yourself</h3>
+          <div class="form-row">
+            <div class="field"><label for="c-name">Full name</label><input id="c-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="c-contact">Preferred contact</label>
+              <select id="c-contact" name="contact"><option>Email</option><option>Phone call</option><option>Text message</option><option>WhatsApp</option></select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+            <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="c-status">Where are you now?</label>
+              <select id="c-status" name="status"><option>Just an idea</option><option>Notes or an outline</option><option>A partial draft</option><option>A completed draft</option></select>
+            </div>
+            <div class="field"><label for="c-time">Preferred consultation date</label><input id="c-time" name="time" type="date" required></div>
+          </div>
+          <div class="field"><label for="c-goal">What would you like the finished work to do?</label><textarea id="c-goal" name="goal" placeholder="A few sentences is plenty. Please don't send private details or manuscripts yet; we'll collect those securely after we speak."></textarea></div>
+        </fieldset>
+
+        <p class="notice">If a consultation fee applies, it will be shown before you confirm. Consultation payments are non-refundable.</p>
+        <p style="margin-top:22px"><button class="btn red" type="submit">Request My Consultation</button></p>
+      </form>
+
+      <div id="consult-confirm" class="confirm plate" tabindex="-1">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <div class="plate-title">Your Request is Received</div>
+        <div class="ornament-rule"><span>✠</span></div>
+        <h2>Thank you, <span data-name></span>.</h2>
+        <p class="lede">A GhostMyBook writer will be in touch by your chosen method to confirm your 55-minute consultation.</p>
+        <p class="small muted">(Preview site: requests will be delivered once the booking system is connected.)</p>
+        <div class="seal">Request<br>✦<br>Sealed</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -33,7 +33,7 @@
         '<a href="consultation.html">Book a 55-minute consultation →</a>' +
       "</div></div>" +
       '<header class="site-header"><div class="wrap header-row">' +
-        '<a class="logo" href="index.html">Ghost<em>My</em>Book<small>Writers · Publishers · Booksellers</small></a>' +
+        '<a class="logo" href="index.html"><img class="logo-mark" src="images/logo.png" alt="" width="560" height="346"><span>Ghost<em>My</em>Book<small>Writers · Publishers · Booksellers</small></span></a>' +
         '<nav class="nav-links" id="nav-links" aria-label="Main">' + links + "</nav>" +
         '<div class="header-actions">' +
           '<button class="satchel" data-open-cart aria-label="Open satchel">Satchel <span class="cart-count">0</span></button>' +
@@ -58,6 +58,7 @@
       '<footer><div class="wrap">' +
         '<div class="foot-grid">' +
           "<div>" +
+            '<img class="foot-logo" src="images/logo.png" alt="GhostMyBook logo: a hand writing in an open book with a quill" width="560" height="346">' +
             '<div class="foot-brand">Ghost<em>My</em>Book</div>' +
             '<p class="small" style="max-width:36ch">We write for people with a story to tell, then publish and sell books from authors everywhere. A department of ConVo Neighborhood.</p>' +
           "</div>" +

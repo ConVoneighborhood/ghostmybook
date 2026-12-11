@@ -336,3 +336,25 @@ footer li { margin-bottom: 8px; }
 .access { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
 @media (max-width: 920px) { .reader { grid-template-columns: minmax(0,1fr); } .reader-side { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 18px; align-items: start; } .reader-side dl { margin: 0; } .access { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 600px) { .page .text { font-size: 18px; } }
+.logo { display: inline-flex; align-items: center; gap: 10px; }
+.logo-mark { height: 50px; width: auto; }
+.foot-logo { width: 170px; height: auto; margin-bottom: 8px; }
+@media (max-width: 600px) { .logo-mark { height: 38px; } }
+@media (max-width: 600px) {
+  .logo { font-size: 22px; gap: 6px; }
+  .logo-mark { height: 32px; }
+  .header-row { gap: 10px; }
+  .header-actions { gap: 6px; }
+  .satchel { padding: 6px 10px; font-size: 13px; }
+}
+@media (max-width: 380px) { .satchel { font-size: 0; gap: 0; padding: 6px 8px; } .satchel .cart-count { font-size: 12px; } }
+.nav-links a, .btn, .satchel { white-space: nowrap; }
+.logo small { white-space: nowrap; }
+@media (max-width: 1320px) { .logo small { display: none; } .nav-links a { padding: 8px 9px; } }
+@media (max-width: 1180px) {
+  .menu-btn { display: inline-block; }
+  .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; background: var(--paper); border-bottom: 1px solid var(--line); padding: 10px 20px 18px; }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 12px 6px; border-bottom: 1px solid var(--line); border-radius: 0; }
+  .nav-links a.active { box-shadow: none; }
+}
